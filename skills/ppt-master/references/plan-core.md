@@ -89,7 +89,7 @@ With notes disabled, keep all required meaning on the page or confirmed presente
 
 ## 5. Resources
 
-During roster planning, treat PPT Master's visual and native kit as active by default: (1) role-tiered exposed grounds (`§5.1`), (2) transparent spot slices (`Illustration Sheet` + `slice_images.py`) or procedural diagrams (`svg_draft.py`), (3) recalled studies and shaped photos, and (4) native charts, tables, presets, diagrams, maps, and icons. Omitting any capability requires a concrete subject, aesthetic-fit, surface-fit, fidelity, or reading-mode reason (§5.1) — never laziness. Pair documentary photos (`provided`/`web`) with bespoke `ai` visuals where metaphor or atmosphere elevates the page. Flag upfront `svg_draft.py` fragments (§5.1). Describe contour intent in §III `Theme` or context, suggest §IX `Composition` References, and leave presets, geometry, and carriers to Executor.
+During roster planning, treat PPT Master's visual and native kit as active by default: (1) role-tiered exposed grounds (`§5.1`), (2) transparent spot slices (`Illustration Sheet` + `slice_images.py`) or procedural diagrams (`svg_draft.py`), and (3) native charts, tables, presets, diagrams, maps, and icons. Omitting any capability requires a concrete subject, aesthetic-fit, surface-fit, fidelity, or reading-mode reason (§5.1) — never laziness. Pair documentary photos (`provided`/`web`) with bespoke `ai` visuals where metaphor or atmosphere elevates the page. Flag upfront `svg_draft.py` fragments (§5.1). Describe contour intent in §III `Theme` or context, suggest §IX `Composition` References, and leave presets, geometry, and carriers to Executor.
 
 | Communication job | Prepared resource or information model |
 |---|---|

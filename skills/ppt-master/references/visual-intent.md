@@ -24,11 +24,13 @@ Even from text alone, envision the opening, key visual and resolution on the tar
 
 **Composition studies** — Inspect each preview immediately. Without vision read `contour`, `tone`, `roles`, `framing`, `cue`. Check `photo_inputs`, `flexible`, `asset_needs`, `caution`. Test fit via `--aspects`, `--reserve` or `--page HANDLE --frame`. If none fit, retry once with `--exclude` or adjusted `--tone`/`--role`. Attach adopted handles to §IX `Composition` entries or reject on concrete content/fidelity grounds. Repeat after style/layout changes.
 
-**Register × role** — Omit `--tone` first so formal/business/architecture draws also mix restrained and expressive studio options; filter `--tone` only on retries. Treat fitting sculpted silhouettes as the benchmark on `cover|section|ending` — reject only when a bespoke layout beats them on focus, reading order or identity, never because a plain rectangle feels faster or safer than `svg_slide.py`. Use index contours for `toc`. On `content` keep standalone buildings, products, tools or portraits unclipped; cultural photography allows responsive contours.
+**Register × role** — Omit `--tone` on the first draw across all subjects. Filter only on retries. Compare sculpted silhouettes with open compositions on `cover|section|ending` for focus, reading order and identity. Choose by visual fit, never implementation ease. Consider index contours for `toc`. On `content` keep standalone buildings, products, tools or portraits unclipped. Cultural photography allows responsive contours.
 
-**Fidelity** — Keep standalone relics, scrolls, calligraphy, seals and complete masterpieces in intact rectangular, scroll or loupe frames; fragmentary murals or heritage textures may use studio openings on cover/section slides without cutting key figures.
+**Fidelity** — Keep technical blueprints, schematics, maps, charts and screenshots intact, free of decorative cropping or masks. Preserve standalone relics, scrolls, calligraphy, seals and complete masterpieces in intact rectangular, scroll or loupe frames. Fragmentary murals or heritage textures may use studio openings on cover/section slides without cutting key figures.
 
-Align horizons, scale/light and contrast. Reuse for continuity or vary via `--exclude`. For `flexible` (`1..W`) studies use `panorama=True/False`, `slot_groups`, varied crops or `study.clip()`, never identical repeats. Adapt per [`image-layout-patterns.md`](./image-layout-patterns.md) §7.1 and pick `picture_treatments`.
+**Image continuity** — Favor flowing contours that strengthen the focal subject. Never fragment a continuous photograph or illustration into narrow strips or repeated capsules. Such rhythms remain available for abstract vector compositions.
+
+Align horizons, scale/light and contrast. Reuse for continuity or vary via `--exclude`. For adopted `flexible` (`1..W`) studies use `panorama=True/False`, `slot_groups`, varied crops or `study.clip()`, never identical repeats. Adapt per [`image-layout-patterns.md`](./image-layout-patterns.md) §7.1 and pick `picture_treatments`.
 
 **Visual hierarchy** — Check fixation and reading order with `design_test`. Give peers equal weight. For live talks, let visuals carry the claim and move spoken context/caveats to notes. Recompute rates from source counts.
 
